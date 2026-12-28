@@ -6,6 +6,8 @@ import templeMockup from '../assets/React.js Temple Showcase Banner.png';
 import emgTeamPhoto from '../assets/emg-research-team.png';
 import upiMockup from '../assets/UPI Payment Monitor Showcase.png';
 import mediaDownloaderMockup from '../assets/Media Flow Downloader Showcase (1).png';
+import pathaMockup from '../assets/PATHA Foundation Showcase.png';
+import irinasLibraryMockup from '../assets/Irinas Library Showcase.png';
 
 export interface Project {
   id: number;
@@ -73,6 +75,30 @@ export const projects: Project[] = [
   {
     id: 5,
     num: '05',
+    title: 'PATHA Foundation',
+    description: 'Official web platform for PATHA Foundation — guiding young minds from classroom dreams to real-world leadership through academic mentorship, competitive exam readiness, and community education programs.',
+    image: pathaMockup,
+    tags: ['React', 'TypeScript', 'Tailwind CSS', 'Education'],
+    github: '',
+    live: 'https://pathafoundation.com/',
+    note: 'Education & Leadership',
+    category: 'Web App',
+  },
+  {
+    id: 6,
+    num: '06',
+    title: "Irina's Library — DHOHSS Pookkarathara",
+    description: 'School and community book-buying & library delivery portal for DHOHSS Pookkarathara (NSS Unit 301). Enables students and local readers to browse Malayalam and English books, place orders, and request doorstep delivery.',
+    image: irinasLibraryMockup,
+    tags: ['React', 'TypeScript', 'Tailwind CSS', 'E-Commerce'],
+    github: '',
+    live: 'https://dhohsslibrary.com/',
+    note: 'School Book Store',
+    category: 'Web App',
+  },
+  {
+    id: 7,
+    num: '07',
     title: 'Pavithram',
     description: 'Modern dairy showcase platform featuring product presentations, customer inquiries, and clean, responsive UI.',
     image: pavithramMockup,
@@ -82,8 +108,8 @@ export const projects: Project[] = [
     category: 'Web App',
   },
   {
-    id: 6,
-    num: '06',
+    id: 8,
+    num: '08',
     title: 'Manaliyarkkavu Kaladithara Temple',
     description: 'Digital platform and cultural showcase for Vadakke Manaliyarkkavu Kaladithara Temple in Naduvattom, Edappal. Features pooja schedules, deity history, festivals, announcements, and bilingual support.',
     image: templeMockup,
@@ -94,8 +120,8 @@ export const projects: Project[] = [
     category: 'Web App',
   },
   {
-    id: 7,
-    num: '07',
+    id: 9,
+    num: '09',
     title: 'Karthika Water supply',
     description: 'A static website and platform built for a water supply client.',
     image: karthikaMockup,
@@ -105,8 +131,8 @@ export const projects: Project[] = [
     category: 'Web App',
   },
   {
-    id: 8,
-    num: '08',
+    id: 10,
+    num: '10',
     title: 'EMG Signal Analysis',
     description: 'Research tool for real-time EMG biomedical signal acquisition and processing, developed during internship at Aster Medcity.',
     image: emgTeamPhoto,
